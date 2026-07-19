@@ -12,4 +12,4 @@ Official proprietary Windows x64 external, read-only Counter-Strike 2 overlay wi
 - [Get support](https://github.com/Zaroomx/ZelixLens-Releases/blob/main/SUPPORT.md)
 - [Join the Discord community](https://discord.gg/KaA3YBZ43D)
 
-Download only from the official repository and verify the published SHA-256 checksums. ZelixLens is an independent project and is not endorsed by Valve. Third-party game software may violate game or platform rules and can result in account restrictions; use it at your own risk.
+Download only from the official repository and verify the published SHA-256 checksums. ZelixLens is not responsible for issues caused by unofficial copies, modified files, incomplete extraction, or incorrect use.
