@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Zaroomx
 
-<!--
-**Zaroomx/Zaroomx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Windows/C++ developer building **ZelixLens for Counter-Strike 2**.
 
-Here are some ideas to get you started:
+## ZelixLens CS2 Edition
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Official proprietary Windows x64 external, read-only Counter-Strike 2 overlay with ESP, radar, and configurable aim settings.
+
+- [View the official repository](https://github.com/Zaroomx/ZelixLens-Releases)
+- [Download the latest release](https://github.com/Zaroomx/ZelixLens-Releases/releases/latest)
+- [Verify downloads](https://github.com/Zaroomx/ZelixLens-Releases/blob/main/VERIFY.md)
+- [Get support](https://github.com/Zaroomx/ZelixLens-Releases/blob/main/SUPPORT.md)
+- [Join the Discord community](https://discord.gg/KaA3YBZ43D)
+
+Download only from the official repository and verify the published SHA-256 checksums. ZelixLens is an independent project and is not endorsed by Valve. Third-party game software may violate game or platform rules and can result in account restrictions; use it at your own risk.
