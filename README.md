@@ -1,8 +1,20 @@
 # Hi, I'm Zaroomx
 
-Windows/C++ developer building **ZelixLens for Counter-Strike 2**.
+Game-hacking and reverse-engineering developer working across multiple games.
+I build Windows software and tooling in **C++ and C#**, and I also create
+**websites and web applications**.
 
-## ZelixLens CS2 Edition
+## What I work on
+
+- Game-hacking research and reverse engineering
+- Windows software, tools, and low-level systems
+- C++ and C# development
+- Websites and web applications
+- Projects spanning different games and engines
+
+## Featured project
+
+### ZelixLens CS2 Edition
 
 Official proprietary Windows x64 external, read-only Counter-Strike 2 overlay with ESP, radar, and configurable aim settings.
 
